@@ -1,0 +1,12 @@
+{
+    "settings": {
+      "username": "6384037102",
+      "log_path": "logs",
+      "topic": "GBZ/SERVER/03",
+      "host": "159.65.152.75",
+      "password": "katomaran2015$",
+      "port": 1883,
+      "device_id": "gbz_server_03",
+      "condo_name":"dharuma"
+    }
+ }

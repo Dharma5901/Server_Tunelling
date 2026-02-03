@@ -1,0 +1,13 @@
+[Unit]
+Description=Keep a tunnel to 'jumpbox' open 
+After=network-online.target
+
+[Service]
+Type=forking
+User=iladmin
+ExecStart=/usr/bin/autossh -Nf -M 0 -o ServerAliveInterval=120 -o ServerAliveCountMax=3 -R 33034:127.0.0.1:22 santhosh_k@jump.gbotz.net
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
